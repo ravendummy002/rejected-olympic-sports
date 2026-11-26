@@ -12,7 +12,7 @@ One line about an Olympic sport that was rejected: competitive napping — the a
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (153 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (154 characters, one line, deterministic).
 
 ---
 
